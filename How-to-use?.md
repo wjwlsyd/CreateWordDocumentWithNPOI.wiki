@@ -4,5 +4,5 @@
       * IWorkbook myworkbook
       * ISheet sheet
       * Tuple<string, string, FieldType> list
-        <header, value, data type>
+        => <header, value, data type>
   
