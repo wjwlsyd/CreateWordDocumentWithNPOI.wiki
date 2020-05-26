@@ -1,5 +1,6 @@
 
 ***
-Jing
-development experience: more than 10 years
-C#,MVC,Winform,SQL,JQuery
+**Jing**<br/>
+**Development Experience:** **More than 10 years**<br/>
+**C#, MVC, Winform, SQL, JQuery**<br/>
+Just SO SO Developer
